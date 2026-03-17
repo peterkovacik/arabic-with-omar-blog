@@ -16,35 +16,39 @@
 
         <div class="about-text">
 
+          <!--
           <div class="bio-block">
             <p class="bio-opening">
-              Peter Omar Kovacik is a scholar and teacher of Classical Arabic, with a focus on Arabic Linguistics, Islamic Studies, and the transmission of the classical scholarly tradition.
+              Peter Omar Kovacik is a teacher of Classical Arabic with a focus on Arabic Linguistics.
             </p>
           </div>
+          -->
 
           <div class="bio-block">
             <h2 class="bio-heading">Background</h2>
             <p>
               <!-- Add your biographical background here -->
-              Lorem ipsum — replace this paragraph with your own background: where you studied, with whom, and what drew you to Classical Arabic and Islamic scholarship.
+              Omar began studying Classical Arabic in 2005 at Qasid Institute in Amman, Jordan. 
+              He has further studied at institutions such as SunniPath, Qibla, Toronto Shariah Program, Fayda Institute, Dar al-Rayyan, and private lessons. He has a bachelor's degree in Linguistics, certificates in Teaching English as a Foreign Language, and has nearly completed a Master of Arts in Islamic Studies from The Islamic Seminary of America.
             </p>
           </div>
 
+          <!--
           <div class="bio-block">
             <h2 class="bio-heading">Scholarly Interests</h2>
             <p>
-              <!-- Add your scholarly interests here -->
-              His scholarly interests include Arabic morphology and syntax, Quranic linguistics, the history of the Arabic grammatical tradition, and the methodology of classical Islamic scholarship.
+              Add your scholarly interests here
+              His scholarly interests include ...
             </p>
           </div>
-
+          
           <div class="bio-block">
             <h2 class="bio-heading">This Journal</h2>
             <p>
-              This journal is a space for extended reflection on topics in Arabic linguistics, Islamic studies, and the craft of teaching Classical Arabic. It is written for students, researchers, and anyone with a serious interest in the Arabic language and its intellectual tradition.
+              This journal is a space for  reflection on topics in Arabic linguistics and Islamic studies. , and the craft of teaching Classical Arabic. It is written for students, researchers, and anyone with a serious interest in the Arabic language and its intellectual tradition.
             </p>
           </div>
-
+          -->
           <div class="bio-contact">
             <span class="ornament">✦</span>
             <p>For correspondence, visit the <NuxtLink to="/contact">Contact</NuxtLink> page.</p>

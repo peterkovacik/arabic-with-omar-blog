@@ -2,7 +2,7 @@
 export default defineNuxtConfig({
   devtools: { enabled: true },
 
-  modules: ['@nuxt/content'],
+  modules: ['@nuxt/content', '@clerk/nuxt'],
 
   content: {
     highlight: { theme: 'github-light' },
@@ -37,7 +37,8 @@ export default defineNuxtConfig({
         {
           rel: 'stylesheet',
           href: 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=IM+Fell+English:ital@0;1&family=Cinzel:wght@400;600&display=swap'
-        }
+        },
+        { rel: 'icon', type: 'image/png', href: '/favicon.png' }
       ]
     }
   },

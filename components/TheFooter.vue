@@ -4,7 +4,7 @@
     <span class="ornament">✦ ✦ ✦</span>
     <nav class="footer-links">
       <NuxtLink to="/blog">Journal</NuxtLink>
-      <NuxtLink to="/resources">Resources</NuxtLink>
+      <!--<NuxtLink to="/resources">Resources</NuxtLink> -->
       <NuxtLink to="/about">About</NuxtLink>
       <NuxtLink to="/contact">Contact</NuxtLink>
     </nav>

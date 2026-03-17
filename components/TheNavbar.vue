@@ -13,9 +13,12 @@
 
       <div class="nav-menu" :class="{ open: menuOpen }">
         <NuxtLink to="/blog"      @click="close">Journal</NuxtLink>
-        <NuxtLink to="/resources" @click="close">Resources</NuxtLink>
+        <!--<NuxtLink to="/resources" @click="close">Resources</NuxtLink> -->
+        <NuxtLink to="/courses"   @click="close">Courses</NuxtLink>
         <NuxtLink to="/about"     @click="close">About</NuxtLink>
         <NuxtLink to="/contact"   @click="close">Contact</NuxtLink>
+        <UserButton v-if="isSignedIn" />
+        <a v-else href="https://concrete-lion-78.accounts.dev/sign-in" class="sign-in-link">Sign In</a>
       </div>
     </div>
   </nav>
@@ -28,6 +31,9 @@ const close = () => { menuOpen.value = false }
 // Close menu on route change
 const route = useRoute()
 watch(() => route.path, () => { menuOpen.value = false })
+
+const { isSignedIn } = useAuth()
+
 </script>
 
 <style scoped>
