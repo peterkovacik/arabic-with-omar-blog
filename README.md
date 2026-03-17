@@ -147,3 +147,4 @@ The site is configured for **Netlify** static deployment out of the box.
 
 For other hosts (Vercel, Cloudflare Pages), change `netlify.toml` accordingly
 and update the Decap CMS backend in `public/admin/config.yml` if needed.
+# arabic-with-omar-blog
